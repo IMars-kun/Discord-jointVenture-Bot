@@ -1,0 +1,54 @@
+{
+  "payment_1769346786329": {
+    "id": "payment_1769346786329",
+    "sessionId": "session_1769346687217",
+    "userId": "357529143644258306",
+    "username": "dragonisseikun",
+    "amount": 1000,
+    "proofImageUrl": "https://cdn.discordapp.com/attachments/1464971356289368197/1464971414590455839/Screenshot_20260125-191811.jpg?ex=69776873&is=697616f3&hm=aa729c49dc2eaac370bd198622317273baac16ba36470cb3621bbde5720205cb&",
+    "status": "APPROVED",
+    "ticketChannelId": "1464971356289368197",
+    "createdAt": "2026-01-25T13:13:06.329Z",
+    "processedAt": "2026-01-25T13:13:14.786Z",
+    "processedBy": "357529143644258306"
+  },
+  "payment_1769347107242": {
+    "id": "payment_1769347107242",
+    "sessionId": "session_1769346687217",
+    "userId": "1464972002271039564",
+    "username": "issei048378",
+    "amount": 1000,
+    "proofImageUrl": "https://cdn.discordapp.com/attachments/1464972694624932026/1464972760794009710/af52de25-0345-420e-af2d-500d1cb4ed2a.jpg?ex=697769b4&is=69761834&hm=2ca9e2e2110916a10b1e8dd639e2421f04f1614deda5bca3e3d65ab9ea7de28f&",
+    "status": "APPROVED",
+    "ticketChannelId": "1464972694624932026",
+    "createdAt": "2026-01-25T13:18:27.242Z",
+    "processedAt": "2026-01-25T13:18:39.375Z",
+    "processedBy": "357529143644258306"
+  },
+  "payment_1769347727943": {
+    "id": "payment_1769347727943",
+    "sessionId": "session_1769347637605",
+    "userId": "1380924940592873562",
+    "username": "kuroameee610",
+    "amount": 100,
+    "proofImageUrl": "https://cdn.discordapp.com/attachments/1464975249190817855/1464975363732930782/image.png?ex=69776c20&is=69761aa0&hm=a270c7bc3260aa031d05a1ca5a56ba52c13404f6495f1f090932966028ddc98f&",
+    "status": "APPROVED",
+    "ticketChannelId": "1464975249190817855",
+    "createdAt": "2026-01-25T13:28:47.944Z",
+    "processedAt": "2026-01-25T13:28:55.241Z",
+    "processedBy": "357529143644258306"
+  },
+  "payment_1769347774606": {
+    "id": "payment_1769347774606",
+    "sessionId": "session_1769347637605",
+    "userId": "1464972002271039564",
+    "username": "issei048378",
+    "amount": 100,
+    "proofImageUrl": "https://cdn.discordapp.com/attachments/1464975501469679709/1464975559820836884/af52de25-0345-420e-af2d-500d1cb4ed2a.jpg?ex=69776c4f&is=69761acf&hm=06985b9af5ca8ca01f0f7de2754d504af85f6ce77656ed045c5e5dcff64168c5&",
+    "status": "APPROVED",
+    "ticketChannelId": "1464975501469679709",
+    "createdAt": "2026-01-25T13:29:34.606Z",
+    "processedAt": "2026-01-25T13:30:00.975Z",
+    "processedBy": "357529143644258306"
+  }
+}

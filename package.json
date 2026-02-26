@@ -1,0 +1,17 @@
+{
+  "name": "bot_patungan",
+  "version": "1.0.0",
+  "description": "Discord bot untuk sistem patungan dengan QRIS",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

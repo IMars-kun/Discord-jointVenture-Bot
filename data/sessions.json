@@ -1,0 +1,25 @@
+{
+  "session_1771856870453": {
+    "id": "session_1771856870453",
+    "title": "aaa",
+    "price": 2000,
+    "startType": "MANUAL",
+    "maxSlots": 10,
+    "duration": "12",
+    "status": "OPEN",
+    "participants": [
+      {
+        "userId": "357529143644258306",
+        "username": "dragonisseikun",
+        "status": "PENDING_PAYMENT",
+        "joinedAt": "2026-02-23T14:28:02.021Z",
+        "ticketChannelId": "1475499635362762946"
+      }
+    ],
+    "privateChannelId": null,
+    "roleIds": [],
+    "createdAt": "2026-02-23T14:27:50.453Z",
+    "publishedMessageId": "1475499622465015941",
+    "publishedChannelId": "1464852680383009017"
+  }
+}
